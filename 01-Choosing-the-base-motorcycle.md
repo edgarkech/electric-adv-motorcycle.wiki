@@ -1,1 +1,1 @@
-According to the basic requirements, I have to find a suitable motorcycle for this electric conversion project.
+According to the [basic requirements](https://github.com/edgarkech/electric-adv-motorcycle/wiki/00-Basic-Requirements), I have to find a suitable motorcycle for this electric conversion project.
