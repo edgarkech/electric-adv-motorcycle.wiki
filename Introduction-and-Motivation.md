@@ -1,6 +1,6 @@
 Let me give you a little bit of introduction for a better understanding of this whole project.
 
-## About me:
+## About me
 At the time of writing, it is the year 2025 and I am 49 years old and live near Frankfurt (Germany). 
 Originally I studied mechanical engineering, but never worked as mechanical engineer. I worked 10 years as project engineer for production logistics before working for 13 years as business intelligence consultant.
 
