@@ -12,7 +12,7 @@ Must have:
 Nice to have:
 * capable of doing some gravel and light offroad stuff (more than 160mm suspension travel, 19" or 21" front wheel)
 
-There are some more requirements and restrictions, resulting from either my [personal](https://github.com/edgarkech/electric-adv-motorcycle/wiki/Introduction-and-Motivation) or the [regulatory situation](https://github.com/edgarkech/electric-adv-motorcycle/wiki/Street-legality-and-approval) in Germany.
+There are some more requirements and restrictions, resulting from either my [personal](https://github.com/edgarkech/electric-adv-motorcycle/wiki/00-Introduction-and-Motivation) or the [regulatory situation](https://github.com/edgarkech/electric-adv-motorcycle/wiki/00-Street-legality-and-approval) in Germany.
 * no cutting or welding on frame and swing arms (can't do this by myself, also requires lots of efforts to get approved)
 * original motor of the base motorcycle should not be a stressed member of the frame
 * not using a hub motor due to the large unsprung mass, gyroscopical force and typically requiring modifications to swing arms and braking system
