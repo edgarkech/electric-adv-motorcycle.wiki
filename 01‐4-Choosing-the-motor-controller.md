@@ -1,0 +1,1 @@
+the choice of the motor controller depends on the projected battery - there are multiple options available and since we don't project peak performance, we can target some cheaper options 
