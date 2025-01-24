@@ -10,7 +10,9 @@ At the time of writing (January 2025), I have a pre-selection of the following m
 * Suzuki SV650/1000 MY2003 to MY2010, models with handlebar on the upper triple clamp (no clip-ons) 
 * Yamaha TDM850/900
 * Aprilia ETV 1000 Caponord
+* Aprilia Shiver/Dorsoduro 750
 * Hyosung GT 650
+* Suzuki Gladius 650
 
 While I would prefer the Suzuki SV650/1000 for its frame, the V-Strom has the advantage of the 19" front wheel for being a little bit more capable on gravel.
  
