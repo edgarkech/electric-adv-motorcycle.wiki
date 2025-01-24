@@ -14,6 +14,6 @@ Nice to have:
 
 There are some more requirements and restrictions, resulting from either my [personal](https://github.com/edgarkech/electric-adv-motorcycle/wiki/Introduction-and-Motivation) or the [regulatory situation](https://github.com/edgarkech/electric-adv-motorcycle/wiki/Street-legality-and-approval) in Germany.
 * no cutting or welding on frame and swing arms (can't do this by myself, also requires lots of efforts to get approved)
-* original motor should not be a stressed member of the frame
+* original motor of the base motorcycle should not be a stressed member of the frame
 * not using a hub motor due to the large unsprung mass, gyroscopical force and typically requiring modifications to swing arms and braking system
 
