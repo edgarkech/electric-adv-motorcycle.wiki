@@ -1,0 +1,1 @@
+choosing the BMS depends on the targeted battery configuration
