@@ -8,4 +8,4 @@ For persons not familiar with German street legality:
 * While having lots of strict rules and regulations it is also at the discretion of the test engineer, how he interprets these regulations and thus how the vehicle has/is to be tested. So it is crucial to find a "friendly" test engineer - ideally before even starting the project and discussing the "do and don't".
 * There are modifications which will be critical even to a friendly test engineer. Modifications to a motorcycle's frame or braking system have to be really sound for getting an approval
 
-
+Getting a build-from-scratch vehicle approved is much more difficult and requires much more efforts than modifying an existing vehicle. Thus my approach is to modify as little as possible of the structural and safety-related components.
