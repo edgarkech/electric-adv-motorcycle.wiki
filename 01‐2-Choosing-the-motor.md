@@ -1,0 +1,1 @@
+The most common motor option seems to be the QSMotor QS138 90h v3.
