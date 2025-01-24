@@ -10,6 +10,7 @@ Must have:
 * range of 120+ kilometers when riding smaller backcountry roads at an avg speed of about 60km/h
 * chargable at public charging stations ("type 2" chargers)
 * comfortable enough to spend a full day in the saddle (OK, we will need some charging breaks)
+
 Nice to have:
 * capable of doing some gravel and light offroad stuff (more than 160mm suspension travel, 19" or 21" front wheel)
 
