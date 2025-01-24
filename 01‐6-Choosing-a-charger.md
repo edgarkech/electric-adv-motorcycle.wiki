@@ -1,0 +1,2 @@
+We want to be able to charge our motorcycle at public "type 2" chargers. And because we don't want to spend too much time waiting, we are targeting a charger which allows us to charge with 6kW.
+Possible option: TC-Charger 6kW 
