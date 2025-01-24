@@ -1,6 +1,6 @@
 # Welcome to the electric-adv-motorcycle wiki!
 
-This project is all about building an electric ADV or touring motorcycle with the following basic requirements:
+This project is all about building an electric ADV or touring motorcycle or better converting an existing motorcycle to an EV with the following basic requirements:
 
 Must have:
 * base motorcycle available in Germany
