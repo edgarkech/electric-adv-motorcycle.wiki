@@ -14,5 +14,5 @@ At the time of writing (January 2025), I have a pre-selection of the following m
 * Hyosung GT 650
 * Suzuki Gladius 650
 
-While I would prefer the Suzuki SV650/1000 for its frame, the V-Strom has the advantage of the 19" front wheel for being a little bit more capable on gravel.
- 
+Unfortunately, I don't have access to any of these bikes for taking measurements, so choosing one of them would still be a gamble. To mitigate this, I will try to get some measurements from eBay-sellers who have frames for these bikes listed. Because we will need a large battery for our targeted range, we need as much space without any "interference" as we can get.
+
