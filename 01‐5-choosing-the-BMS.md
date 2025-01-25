@@ -1,1 +1,0 @@
-Choosing the BMS (battery management system) depends on the targeted battery configuration. As of now I am tending towards an ANT BMS, since they seem to be good enough and inexpensive. 
