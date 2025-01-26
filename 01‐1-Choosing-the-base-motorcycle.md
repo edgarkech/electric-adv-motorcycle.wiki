@@ -13,6 +13,7 @@ At the time of writing (January 2025), I have a pre-selection of the following m
 * Aprilia Shiver/Dorsoduro 750
 * Hyosung GT 650
 * Suzuki Gladius 650
+* Honda VFR 750F (RC36)
 
 Unfortunately, I don't have access to any of these bikes for taking measurements, so choosing one of them would still be a gamble. To mitigate this, I will try to get some measurements from eBay-sellers who have frames for these bikes listed. Because we will need a large battery for our targeted range, we need as much space without any "interference" as we can get.
 
