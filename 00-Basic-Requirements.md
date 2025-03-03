@@ -3,7 +3,7 @@ Here are the initial requirements for my DIY-electric-converted motorcycle
 Must have:
 * base motorcycle available in Germany
 * base motorcycle has to be street legal in Germany
-* converted motorcycle should be less than 200kg
+* converted motorcycle should not be heavier than its original, also a weight below 200kg would be nice.
 * top speed of 120km/h
 * range of 120+ kilometers when riding smaller backcountry roads at an avg speed of about 60km/h
 * chargable at public charging stations ("type 2" chargers) with 6kW
