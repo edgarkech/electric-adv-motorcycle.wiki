@@ -8,10 +8,11 @@ It may sound trivial, but since I want to get a street legal electric motorcycle
 At the time of writing (January 2025), I have a pre-selection of the following motorcycles:
 * Suzuki V-Strom 650/1000 (DL 1000 preferred due to slightly wider frame)
 * Suzuki SV650/1000 MY2003 to MY2010, models with handlebar on the upper triple clamp, no clip-ons (SV 1000 preferred due to slightly wider frame)
-* Hyosung GT 650 (quite similar to the Suzuki SV650, original motor seems to be derived from an earlier Suzuki version)
 * Yamaha TDM850/900 (may be a bit tight between the frame beams) 
-* Aprilia ETV 1000 Caponord
-* Honda VFR 750F (RC36)
+* Aprilia ETV 1000 Caponord (maybe a bit too exotic)
+* Honda VFR 750F (RC36/II preferred, but maybe a bit too sporty)
+* Kawasaki ZZR 600 (maybe a bit too sporty)
+* Kawasaki ZZR 1100 (maybe a bit too heavy)
 
 Unfortunately, I don't have access to any of these bikes for taking measurements, so choosing one of them is still a little bit of a gamble. To mitigate this, I will try to get some measurements from eBay-sellers who have frames for these bikes listed. 
 Because we will need a large battery for our targeted range, we need as much space without any "interference" as we can get.
