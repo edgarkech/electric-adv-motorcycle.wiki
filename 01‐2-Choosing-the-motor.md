@@ -4,3 +4,4 @@ Also, I don't like the idea of removing the motor for a tyre change.
 As a result, the most obvious motor option seems to be the QSMotor QS138 90h v3 with the 2.35:1 reduction gear. 
 There are lots of reports from people running this motor successfully way above the nominal specs.
 Of course this motor would need some space within the frame, but overall it seems to me the superior option.
+Alternatively there is also the similar QS165 60h motor with gears.
