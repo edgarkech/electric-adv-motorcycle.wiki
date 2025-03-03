@@ -10,9 +10,12 @@ At the time of writing (January 2025), I have a pre-selection of the following m
 * Suzuki SV650/1000 MY2003 to MY2010, models with handlebar on the upper triple clamp, no clip-ons (SV 1000 preferred due to slightly wider frame)
 * Yamaha TDM850/900 (4TX model preferred over 3VD) 
 * Aprilia ETV 1000 Caponord (maybe a bit too exotic)
+honorable mentions
 * Honda VFR 750F (RC36/II preferred, but maybe a bit too sporty)
 * Kawasaki ZZR 600 (maybe a bit too sporty)
-* Kawasaki ZZR 1100 (maybe a bit too heavy)
+* Kawasaki ZZR 1100 (maybe a bit too heavy, but lots of space for a larger battery)
+* Suzuki RF 600/900 (maybe a bit too sporty)
+* BMW K1200 RS (1997-2005, maybe a bit too heavy, also challenging regarding the shaft drive)
 
 Unfortunately, I don't have access to any of these bikes for taking measurements, so choosing one of them is still a little bit of a gamble. To mitigate this, I will try to get some measurements from eBay-sellers who have frames for these bikes listed. 
 Because we will need a large battery for our targeted range, we need as much space without any "interference" as we can get.
