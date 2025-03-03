@@ -10,6 +10,7 @@ At the time of writing (January 2025), I have a pre-selection of the following m
 * Suzuki SV650/1000 MY2003 to MY2010, models with handlebar on the upper triple clamp, no clip-ons (SV 1000 preferred due to slightly wider frame)
 * Yamaha TDM850/900 (4TX model preferred over 3VD) 
 * Aprilia ETV 1000 Caponord (maybe a bit too exotic)
+
 honorable mentions
 * Honda VFR 750F (RC36/II preferred, but maybe a bit too sporty)
 * Kawasaki ZZR 600 (maybe a bit too sporty)
