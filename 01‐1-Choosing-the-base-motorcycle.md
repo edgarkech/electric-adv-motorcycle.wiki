@@ -6,9 +6,9 @@ It may sound trivial, but since I want to get a street legal electric motorcycle
 4. Since I am only interested in a good and suitable chassis (frame, swing arms, forks, wheels, braking system), I don't care about the original motor's condition, optical or electrical issues.
 
 At the time of writing (January 2025), I have a pre-selection of the following motorcycles which seem to be easily available in Germany:
-* Suzuki V-Strom 650/1000 (DL 1000 preferred due to slightly wider frame)
+* first generation Suzuki V-Strom 650/1000 (DL 1000 preferred due to slightly wider frame)
 * Suzuki SV650/1000 MY2003 to MY2010, models with handlebar on the upper triple clamp, no clip-ons (SV 1000 preferred due to slightly wider frame)
-* Yamaha TDM850/900 (may be a bit tight between the frame beams) 
+* Yamaha TDM850/900 (4TX model preferred over 3VD) 
 * Aprilia ETV 1000 Caponord (maybe a bit too exotic)
 * Honda VFR 750F (RC36/II preferred, but maybe a bit too sporty)
 * Kawasaki ZZR 600 (maybe a bit too sporty)
