@@ -2,7 +2,7 @@ Before really starting this kind of project, it is crucial for me to know exactl
 One of the most important steps within this electric conversion project is getting the motorcycle approved for running legally on German streets.
 The best strategy is doing my homework. Gathering enough information and having some kind of concept to discuss with a test engineer. 
 
-* What is his take? Is he willing to approve such a project? 
+* What is his take? Is he/she willing to approve such a project? 
 * Is the approach of "it is just replacing the combustion engine with an electric motor and a battery" valid? 
 * Which "secondary" modifications are inspected in detail?
 * What specific regulations do apply?
