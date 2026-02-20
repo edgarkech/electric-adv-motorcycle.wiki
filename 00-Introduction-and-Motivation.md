@@ -15,8 +15,8 @@ Everything has to be created of ready-made components (sort of). So i am restric
 ## Why an electrical ADV bike?
 At the time of writing, the choices for a bike fitting my basic requirements are somewhere in between non-existent and too expensive.
 Yes, there are lots of electric motorcycles for commuting or urban riding, but as soon as we are talking about a decent range for touring or even traveling, there is next to nothing.
-Honorable mentions:
-Zero DS/DSR: too expensive as soon as you want to have decent range and charging
-Can-Am Origin: interesting concept, almost perfect, but still with range limitations
-Blacktea Wildfire: interesting concept, a little bit too much scrambler and the hub motor isn't my preference 
+### Honorable mentions:
+* Zero DS/DSR: too expensive as soon as you want to have decent range and charging
+* Can-Am Origin: interesting concept, almost perfect, but still with range limitations
+* Blacktea Wildfire: interesting concept, a little bit too much scrambler and the hub motor isn't my preference 
 
